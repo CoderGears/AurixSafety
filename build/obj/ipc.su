@@ -1,0 +1,3 @@
+src/shared/ipc.c:12:6:Ipc_SetSetpoint	24	static
+src/shared/ipc.c:17:8:Ipc_GetSetpoint	24	static
+src/shared/ipc.c:24:6:Ipc_ReportFault	16	static

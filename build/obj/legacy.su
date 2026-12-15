@@ -1,0 +1,8 @@
+src/util/legacy.c:18:8:Legacy_Buffer	32	static
+src/util/legacy.c:28:8:Legacy_Classify	24	static
+src/util/legacy.c:40:6:Legacy_Retry	16	static
+src/util/legacy.c:48:9:Legacy_Ramp	24	static
+src/util/legacy.c:55:8:Legacy_Pun	16	static
+src/util/legacy.c:62:8:Legacy_Sum	24	static
+src/util/legacy.c:70:6:Legacy_Abort	8	static
+src/util/legacy.c:75:8:Legacy_Unused	16	static

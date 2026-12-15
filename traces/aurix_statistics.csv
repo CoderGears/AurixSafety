@@ -1,0 +1,14 @@
+Tracealyzer statistics report (demo)
+Trace duration (s),3.0
+
+Tasks
+Name,Priority,Instances,CPU Load (%),Execution Time Min (us),Execution Time Avg (us),Execution Time Max (us),Response Time Avg (us),Response Time Max (us),Period (us),Stack Size (bytes),Stack Max Used (bytes)
+Comm,24,180,5.2,400,866,3200,1063,10510,20000,1024,410
+Logger,16,30,2.7,2700,2700,2700,11805,21070,100000,768,520
+Diag,8,6,0.2,800,821,850,830,900,500000,512,512
+TmrSvc,40,3,0.2,1820,1820,1820,13810,13810,1000000,256,150
+IDLE,0,,91.2,,,,,,,,
+
+ISRs
+Name,Instances,CPU Load (%),Execution Time Avg (us),Execution Time Max (us)
+Can0Rx_Handler,425,1.8,130,10110

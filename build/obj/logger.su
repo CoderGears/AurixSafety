@@ -1,0 +1,2 @@
+src/app/logger.c:8:6:Log_Write	32	static
+src/app/logger.c:15:6:LoggerTask	40	static

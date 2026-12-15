@@ -1,0 +1,6 @@
+# Dependencies of the AurixDemo (third-party code that is part of the firmware image)
+[requires]
+freertos-kernel/10.4.3
+lwip/2.1.2
+mbedtls/2.16.6
+zlib/1.2.11

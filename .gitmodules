@@ -1,0 +1,6 @@
+[submodule "third_party/freertos"]
+	path = third_party/freertos
+	url = https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+[submodule "third_party/illd"]
+	path = third_party/illd
+	url = https://github.com/Infineon/AURIX_code_examples.git

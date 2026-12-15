@@ -1,0 +1,3 @@
+src/motor/foc.c:6:6:Foc_Init	8	static
+src/motor/foc.c:8:6:Foc_Step	40	static
+src/motor/foc.c:17:15:GtmTom_Handler	56	static

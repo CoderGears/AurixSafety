@@ -1,0 +1,2 @@
+src/app/comm.c:7:8:Comm_ParseCommand	296	static
+src/app/comm.c:44:6:CommTask	120	static

@@ -1,0 +1,4 @@
+src/util/crc.c:6:8:crc16	24	static
+src/util/crc.c:17:8:Util_Scale	24	static
+src/util/crc.c:23:15:fact	16	static
+src/util/crc.c:24:8:Util_Fact	16	static

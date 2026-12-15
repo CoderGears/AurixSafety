@@ -1,0 +1,75 @@
+{
+  "DateUtc": "2026-12-10T09:00:00Z",
+  "Deps": [
+    {
+      "Key": "conan|freertos-kernel|10.4.3",
+      "Checked": true,
+      "Note": "",
+      "Vulns": [
+        {
+          "Id": "DEMO-0001",
+          "Cve": "",
+          "Severity": "Medium",
+          "Summary": "SYNTHETIC SAMPLE: out-of-range queue length is not rejected (replace with the live OSV answer)."
+        }
+      ]
+    },
+    {
+      "Key": "conan|lwip|2.1.2",
+      "Checked": true,
+      "Note": "",
+      "Vulns": [
+        {
+          "Id": "DEMO-0002",
+          "Cve": "",
+          "Severity": "High",
+          "Summary": "SYNTHETIC SAMPLE: crafted TCP option is parsed past the end of the packet."
+        },
+        {
+          "Id": "DEMO-0003",
+          "Cve": "",
+          "Severity": "Medium",
+          "Summary": "SYNTHETIC SAMPLE: DNS reply with a bad length is accepted."
+        }
+      ]
+    },
+    {
+      "Key": "conan|mbedtls|2.16.6",
+      "Checked": true,
+      "Note": "",
+      "Vulns": [
+        {
+          "Id": "DEMO-0004",
+          "Cve": "",
+          "Severity": "Critical",
+          "Summary": "SYNTHETIC SAMPLE: padding check in a block cipher mode can leak the plain text."
+        },
+        {
+          "Id": "DEMO-0005",
+          "Cve": "",
+          "Severity": "High",
+          "Summary": "SYNTHETIC SAMPLE: a certificate chain with a self-issued entry is accepted."
+        }
+      ]
+    },
+    {
+      "Key": "conan|zlib|1.2.11",
+      "Checked": true,
+      "Note": "",
+      "Vulns": [
+        {
+          "Id": "DEMO-0006",
+          "Cve": "",
+          "Severity": "High",
+          "Summary": "SYNTHETIC SAMPLE: a crafted stream overflows a buffer when inflating."
+        }
+      ]
+    },
+    {
+      "Key": "git submodule|freertos|",
+      "Checked": false,
+      "Note": "Not checked: no tag recorded in the demo",
+      "Vulns": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+Memory Configuration
+
+Name             Origin             Length             Attributes
+pfls0            0x0000000080000000 0x0000000000300000 xr
+dsram0           0x0000000070000000 0x000000000003c000 rw
+dsram1           0x0000000060000000 0x000000000003c000 rw
+dsram2           0x0000000050000000 0x0000000000018000 rw
+cpu0_dlmu        0x0000000090000000 0x0000000000010000 rw
+psram0           0x0000000070100000 0x0000000000010000 x
+
+Linker script and memory map
+
+.text           0x0000000080000020    0x1c4a8
+ *(.text*)
+ .text          0x0000000080000020    0x1c4a8 main.o
+
+.data           0x0000000070000000       0x40 load address 0x000000008001c4c8
+ *(.data*)
+ .data.__libc_state
+                0x0000000070000000       0x40 libc.a
+
+.bss 0x0000000070000000 0x3f2c
+ *(.bss*)
+ .bss.ucHeap
+                0x0000000070000000     0x3000 heap_4.o
+ .bss.s_ring
+                0x0000000070003000      0x800 logger.o
+ .bss.s_rx
+                0x0000000070003800        0x8 comm.o
+ .bss.xIdleStack
+                0x0000000070003808      0x200 tasks.o
+ .bss.xTimerStack
+                0x0000000070003a08      0x400 timers.o
+ .bss.pxReadyLists
+                0x0000000070003e08      0x100 tasks.o
+ .bss.g_faultFlags
+                0x0000000070003f08        0x4 ipc.o
+ .bss.g_cycleCount
+                0x0000000070003f0c        0x4 ipc.o
+ .bss.g_diagCounter
+                0x0000000070003f10        0x4 diag.o
+ .bss.g_statusWord
+                0x0000000070003f14        0x4 diag.o
+ .bss.s_head
+                0x0000000070003f18        0x4 logger.o
+ .bss.s_lock
+                0x0000000070003f1c        0x4 ipc.o
+ .bss.mtx_bus
+                0x0000000070003f20        0x4 Cpu0_Main.o
+ .bss.mtx_cfg
+                0x0000000070003f24        0x4 Cpu0_Main.o
+ .bss.q_can
+                0x0000000070003f28        0x4 Cpu0_Main.o
+
+.cpu0_stack     0x0000000070003f2c     0x1000
+ *(.cpu0_stack)
+ .cpu0_stack
+                0x0000000070003f2c     0x1000 crt0.o
+
+.lmubss_cpu0 0x0000000090000000 0x8
+ *(.bss*)
+ .lmubss_cpu0.g_speedSetpoint
+                0x0000000090000000        0x4 ipc.o
+ .lmubss_cpu0.g_safeState
+                0x0000000090000004        0x4 ipc.o
+
+.bss_cpu1 0x0000000060000000 0x8
+ *(.bss*)
+ .bss_cpu1.g_motorSpeed
+                0x0000000060000000        0x4 ipc.o
+ .bss.s_duty
+                0x0000000060000004        0x4 foc.o
+
+.cpu1_stack     0x0000000060000008     0x1000
+ *(.cpu1_stack)
+ .cpu1_stack
+                0x0000000060000008     0x1000 crt0.o
+
+.bss_cpu2 0x0000000050000000 0x157c0
+ *(.bss*)
+ .bss_cpu2.s_snapshot
+                0x0000000050000000    0x157c0 monitor.o
+
+.cpu2_stack     0x0000000050015760     0x1000
+ *(.cpu2_stack)
+ .cpu2_stack
+                0x0000000050015760     0x1000 crt0.o
+

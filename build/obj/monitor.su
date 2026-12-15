@@ -1,0 +1,2 @@
+src/safety/monitor.c:5:6:Monitor_Step	24	static
+src/safety/monitor.c:16:6:Monitor_Capture	16	static

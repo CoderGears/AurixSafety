@@ -1,0 +1,2 @@
+src/drivers/can_drv.c:4:6:Can_Init	8	static
+src/drivers/can_drv.c:7:15:Can0Rx_Handler	72	static

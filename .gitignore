@@ -1,0 +1,4 @@
+# Build output of your own analysis (the sample data in build/ and traces/ is part of the demo and stays)
+*.sarif
+__pycache__/
+.DS_Store

@@ -1,0 +1,74 @@
+[
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/Cpu0_Main.o src/Cpu0_Main.c",
+    "file": "src/Cpu0_Main.c",
+    "output": "build/obj/Cpu0_Main.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/Cpu1_Main.o src/Cpu1_Main.c",
+    "file": "src/Cpu1_Main.c",
+    "output": "build/obj/Cpu1_Main.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/Cpu2_Main.o src/Cpu2_Main.c",
+    "file": "src/Cpu2_Main.c",
+    "output": "build/obj/Cpu2_Main.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/comm.o src/app/comm.c",
+    "file": "src/app/comm.c",
+    "output": "build/obj/comm.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/diag.o src/app/diag.c",
+    "file": "src/app/diag.c",
+    "output": "build/obj/diag.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/logger.o src/app/logger.c",
+    "file": "src/app/logger.c",
+    "output": "build/obj/logger.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/can_drv.o src/drivers/can_drv.c",
+    "file": "src/drivers/can_drv.c",
+    "output": "build/obj/can_drv.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/foc.o src/motor/foc.c",
+    "file": "src/motor/foc.c",
+    "output": "build/obj/foc.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/monitor.o src/safety/monitor.c",
+    "file": "src/safety/monitor.c",
+    "output": "build/obj/monitor.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/ipc.o src/shared/ipc.c",
+    "file": "src/shared/ipc.c",
+    "output": "build/obj/ipc.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/crc.o src/util/crc.c",
+    "file": "src/util/crc.c",
+    "output": "build/obj/crc.o"
+  },
+  {
+    "directory": "/home/claude/AurixSafety",
+    "command": "tricore-clang --target=tricore -mcpu=tc37xx -c -std=gnu11 -Os -g -Wall -fstack-usage -ftime-trace -MMD -DDEVICE_TC375 -D__TRICORE__ -DFREERTOS_ON_CORE0 -I/home/claude/AurixSafety/src -I/home/claude/AurixSafety/include -I/home/claude/AurixSafety/. -o build/obj/legacy.o src/util/legacy.c",
+    "file": "src/util/legacy.c",
+    "output": "build/obj/legacy.o"
+  }
+]
