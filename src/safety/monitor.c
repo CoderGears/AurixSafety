@@ -6,6 +6,7 @@ void Monitor_Step(void)
 {
     uint32 speed = g_motorSpeed;
     uint32 sp = Ipc_GetSetpoint();
+    if (g_brakeRequest != 0u) { g_safeState = 1u; }          /* CHANGE: brake request forces the safe state */
     if (speed > sp + 500u) { g_faultFlags |= 2u; g_safeState = 1u; Log_Write("safe state"); }   /* ASIL code calls the QM logger (takes a FreeRTOS lock of core 0) */
     else if (g_faultFlags == 0u) { g_safeState = 0u; }
     IfxPort_togglePin(13u);

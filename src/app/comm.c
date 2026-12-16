@@ -34,6 +34,10 @@ uint32 Comm_ParseCommand(const uint8 *frame, uint32 len)
         case 0x06:
             result = (frame[1] != 0u) ? ((frame[2] != 0u) ? 6u : 7u) : ((frame[3] != 0u) ? 8u : 9u);
             break;
+        case 0x07:
+            g_brakeRequest = frame[1];                        /* CHANGE: new command */
+            result = 7u;
+            break;
         default:
             result = 0xFFu;
             break;

@@ -7,6 +7,7 @@ uint32 g_faultFlags;                                                      /* no 
 uint32 g_speedSetpoint __attribute__((section(".lmubss_cpu0")));          /* LMU, cached window */
 uint32 g_safeState __attribute__((section(".lmubss_cpu0")));              /* LMU, cached window */
 uint32 g_cycleCount;
+uint32 g_brakeRequest __attribute__((section(".lmubss_cpu0")));          /* CHANGE: LMU, cached window, no lock */
 static volatile IfxCpu_spinLock s_lock;
 
 void Ipc_SetSetpoint(uint32 v)
